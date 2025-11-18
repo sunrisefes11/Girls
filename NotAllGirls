@@ -1,0 +1,17 @@
+{
+  "title": "<Not All Girls Are stupid>",
+  "description": "<good>",
+  "artist": "<Q-TA Minami>",
+  "author": "<Q-TA Minami>",
+  "cover": "<mangacoverurl.jpg>",
+  "chapters": {
+    "<chapter number>": {
+      "title": "<1>",
+      "volume": "<1>",
+      "groups": {
+        "<group name>": "/proxy/api/imgur/chapter/<imgur id>4F09YhT/"
+      },
+      "last_updated": "1616368746"
+    }
+  }
+}
